@@ -92,9 +92,7 @@ flutter analyze
 flutter test
 ```
 
-## Screenshots & Demo
-
-Add your captured screenshots into the `screenshots/` directory and update the filenames below if needed:
+## Screenshots
 
 | Complete Route View | Selected Location & Info Window |
 | --- | --- |
