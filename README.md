@@ -98,10 +98,14 @@ flutter test
 | --- | --- |
 | ![Complete Route View](screenshots/complete_route.png) | ![Selected Location](screenshots/selected_location.png) |
 
-### Screen Recording Checklist
+## Demo Video
 
-- [ ] Google Maps integration loaded with Khulna City Tour
-- [ ] All 4 location markers visible from JSON
-- [ ] Marker info window displaying name & description on tap
-- [ ] Dynamic polyline connecting locations in order
-- [ ] Selecting locations from the list, camera animation, Complete Route, and Reset Camera
+[Watch the Demo Video (`screenshots/demo.mp4`)](screenshots/demo.mp4)
+
+### Demonstrated Features
+
+- [x] Google Maps integration loaded with Khulna City Tour
+- [x] All 4 location markers visible from JSON
+- [x] Marker info window displaying name & description on tap
+- [x] Dynamic polyline connecting locations in order
+- [x] Selecting locations from the list, camera animation, Complete Route, and Reset Camera
